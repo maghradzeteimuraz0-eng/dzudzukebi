@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "ghastbot",
+	"version": "${version}",
+	"name": "Ghast Bot",
+	"description": "Press G to toggle: flies around blocks to ghasts up to 100 blocks away, kills them, eats a golden apple when low, refills magma blocks that explosions broke (normal placement against real blocks, builds a small support if needed), then runs /ec and stores ghast tears and gunpowder. Human-like aiming and timing.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/ghastbot/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.ghastbot.client.GhastBotClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
